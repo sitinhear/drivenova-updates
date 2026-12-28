@@ -8,11 +8,11 @@
   "note": ""
  },
  "phone": {
-  "code": 5,
-  "name": "5.0",
-  "file": "DriveNova-Phone-5.apk",
+  "code": 6,
+  "name": "5.1",
+  "file": "DriveNova-Phone-6.apk",
   "size": 386294,
-  "sha256": "c5a6659168be051fbdc03bd4c7859ddde019f6fcf34c26094b087d6a07d5c8ae",
+  "sha256": "b05aa988e29cd5a8f3754b71e6946f6bdc830d5c7581aae603ca2b2f2267cfd9",
   "note": ""
  }
 }
