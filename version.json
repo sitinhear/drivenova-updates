@@ -1,0 +1,18 @@
+{
+ "player": {
+  "code": 92,
+  "name": "11.7",
+  "file": "DriveNova-92.apk",
+  "size": 5031588,
+  "sha256": "0363f04ae3fa3ec2f1360d87e1483e753e393b07c10b5b303d02170d4f2aea9a",
+  "note": ""
+ },
+ "phone": {
+  "code": 4,
+  "name": "4.0",
+  "file": "DriveNova-Phone-4.apk",
+  "size": 320629,
+  "sha256": "b17c10ddbb6e90363d17835116b41e0d74c50a5495f1eb249784c84a765a65ed",
+  "note": ""
+ }
+}
