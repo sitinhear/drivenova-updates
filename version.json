@@ -1,10 +1,10 @@
 {
  "player": {
-  "code": 101,
-  "name": "12.6",
-  "file": "DriveNova-101.apk",
+  "code": 102,
+  "name": "12.7",
+  "file": "DriveNova-102.apk",
   "size": 5052006,
-  "sha256": "8c0a0cbb4dd3bff6ef742b15ae1f8086ad665ddc0cde48229e5681f404741e27",
+  "sha256": "86a1458c8de0e1200173e0c69e72dbdd6513babc075d1c9965eabec6bb8eeba0",
   "note": ""
  },
  "phone": {
