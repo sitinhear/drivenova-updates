@@ -1,18 +1,18 @@
 {
  "player": {
-  "code": 100,
-  "name": "12.5",
-  "file": "DriveNova-100.apk",
-  "size": 5047910,
-  "sha256": "a56e5adffc18ed9d8cdc59a36fb5a2e18e1a3cf6b332f77d54c64e1dfbc7eac9",
+  "code": 101,
+  "name": "12.6",
+  "file": "DriveNova-101.apk",
+  "size": 5052006,
+  "sha256": "8c0a0cbb4dd3bff6ef742b15ae1f8086ad665ddc0cde48229e5681f404741e27",
   "note": ""
  },
  "phone": {
-  "code": 6,
-  "name": "5.1",
-  "file": "DriveNova-Phone-6.apk",
-  "size": 386294,
-  "sha256": "b05aa988e29cd5a8f3754b71e6946f6bdc830d5c7581aae603ca2b2f2267cfd9",
+  "code": 7,
+  "name": "5.2",
+  "file": "DriveNova-Phone-7.apk",
+  "size": 394547,
+  "sha256": "ae3ce148db7f08bef0a27d0a4f2ae60cedb349a9c2f317bb2be825b0b878123e",
   "note": ""
  }
 }
